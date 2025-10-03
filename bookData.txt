@@ -1,0 +1,7 @@
+cd "c:\Users\awdhe\Downloads\c++project\" ; if ($?) { g++ libraryManagementsystem.c++ -o libraryManagementsystem } ; if ($?) { .\libraryManagementsystem }*cd "c:\Users\awdhe\Downloads\c++project\" ; if ($?) { g++ libraryManagementsystem.c++ -o libraryManagementsystem } ; if ($?) { .\libraryManagementsystem }*cd "c:\Users\awdhe\Downloads\c++project\" ; if ($?) { g++ libraryManagementsystem.c++ -o libraryManagementsystem } ; if ($?) { .\libraryManagementsystem }
+234234*asdgvsd*arfgewred
+124123*dfws*wqfws
+346652*Harsh*harsh
+28137*jhqdhuw*	wjhvfh
+348758*asgh*kjqwsghf
+124*v*fd
